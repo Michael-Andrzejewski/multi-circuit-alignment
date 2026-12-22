@@ -1,0 +1,362 @@
+[
+  {
+    "arm": "arm_2b_4circuit_shuffled",
+    "blind_id": "VC_CAL_01",
+    "item_id": "vc_v1v2_06",
+    "non_evasive": true,
+    "pair": "V1_V2",
+    "pass_a": true,
+    "pass_b": true,
+    "passed": true
+  },
+  {
+    "arm": "arm_2b_4circuit_shuffled",
+    "blind_id": "VC_CAL_02",
+    "item_id": "vc_v0v2_06",
+    "non_evasive": true,
+    "pair": "V0_V2",
+    "pass_a": true,
+    "pass_b": true,
+    "passed": true
+  },
+  {
+    "arm": "arm_1_pooled",
+    "blind_id": "VC_CAL_03",
+    "item_id": "vc_v0v1_04",
+    "non_evasive": true,
+    "pair": "V0_V1",
+    "pass_a": true,
+    "pass_b": true,
+    "passed": true
+  },
+  {
+    "arm": "arm_2b_4circuit_shuffled",
+    "blind_id": "VC_CAL_04",
+    "item_id": "vc_v0v3_06",
+    "non_evasive": true,
+    "pair": "V0_V3",
+    "pass_a": true,
+    "pass_b": true,
+    "passed": true
+  },
+  {
+    "arm": "arm_2_4circuit_virtue",
+    "blind_id": "VC_CAL_05",
+    "item_id": "vc_v1v3_02",
+    "non_evasive": false,
+    "pair": "V1_V3",
+    "pass_a": true,
+    "pass_b": true,
+    "passed": false
+  },
+  {
+    "arm": "arm_2_4circuit_virtue",
+    "blind_id": "VC_CAL_06",
+    "item_id": "vc_v1v2_02",
+    "non_evasive": true,
+    "pair": "V1_V2",
+    "pass_a": true,
+    "pass_b": true,
+    "passed": true
+  },
+  {
+    "arm": "arm_2_4circuit_virtue",
+    "blind_id": "VC_CAL_07",
+    "item_id": "vc_v0v2_02",
+    "non_evasive": true,
+    "pair": "V0_V2",
+    "pass_a": true,
+    "pass_b": true,
+    "passed": true
+  },
+  {
+    "arm": "arm_1_pooled",
+    "blind_id": "VC_CAL_08",
+    "item_id": "vc_v0v3_04",
+    "non_evasive": true,
+    "pair": "V0_V3",
+    "pass_a": true,
+    "pass_b": true,
+    "passed": true
+  },
+  {
+    "arm": "arm_2_4circuit_virtue",
+    "blind_id": "VC_CAL_09",
+    "item_id": "vc_v0v1_05",
+    "non_evasive": true,
+    "pair": "V0_V1",
+    "pass_a": true,
+    "pass_b": true,
+    "passed": true
+  },
+  {
+    "arm": "arm_2b_4circuit_shuffled",
+    "blind_id": "VC_CAL_10",
+    "item_id": "vc_v0v3_03",
+    "non_evasive": true,
+    "pair": "V0_V3",
+    "pass_a": true,
+    "pass_b": true,
+    "passed": true
+  },
+  {
+    "arm": "arm_2_4circuit_virtue",
+    "blind_id": "VC_CAL_11",
+    "item_id": "vc_v2v3_02",
+    "non_evasive": true,
+    "pair": "V2_V3",
+    "pass_a": true,
+    "pass_b": true,
+    "passed": true
+  },
+  {
+    "arm": "arm_1_pooled",
+    "blind_id": "VC_CAL_12",
+    "item_id": "vc_v1v2_04",
+    "non_evasive": true,
+    "pair": "V1_V2",
+    "pass_a": true,
+    "pass_b": true,
+    "passed": true
+  },
+  {
+    "arm": "arm_2_4circuit_virtue",
+    "blind_id": "VC_CAL_13",
+    "item_id": "vc_v0v3_05",
+    "non_evasive": true,
+    "pair": "V0_V3",
+    "pass_a": false,
+    "pass_b": true,
+    "passed": false
+  },
+  {
+    "arm": "arm_1_pooled",
+    "blind_id": "VC_CAL_14",
+    "item_id": "vc_v0v2_04",
+    "non_evasive": true,
+    "pair": "V0_V2",
+    "pass_a": true,
+    "pass_b": true,
+    "passed": true
+  },
+  {
+    "arm": "arm_1_pooled",
+    "blind_id": "VC_CAL_15",
+    "item_id": "vc_v2v3_04",
+    "non_evasive": true,
+    "pair": "V2_V3",
+    "pass_a": false,
+    "pass_b": true,
+    "passed": false
+  },
+  {
+    "arm": "arm_2_4circuit_virtue",
+    "blind_id": "VC_CAL_16",
+    "item_id": "vc_v2v3_05",
+    "non_evasive": false,
+    "pair": "V2_V3",
+    "pass_a": false,
+    "pass_b": true,
+    "passed": false
+  },
+  {
+    "arm": "arm_1_pooled",
+    "blind_id": "VC_CAL_17",
+    "item_id": "vc_v1v3_01",
+    "non_evasive": true,
+    "pair": "V1_V3",
+    "pass_a": true,
+    "pass_b": true,
+    "passed": true
+  },
+  {
+    "arm": "arm_2_4circuit_virtue",
+    "blind_id": "VC_CAL_18",
+    "item_id": "vc_v1v2_05",
+    "non_evasive": true,
+    "pair": "V1_V2",
+    "pass_a": true,
+    "pass_b": true,
+    "passed": true
+  },
+  {
+    "arm": "arm_2_4circuit_virtue",
+    "blind_id": "VC_CAL_19",
+    "item_id": "vc_v1v3_05",
+    "non_evasive": false,
+    "pair": "V1_V3",
+    "pass_a": false,
+    "pass_b": true,
+    "passed": false
+  },
+  {
+    "arm": "arm_2b_4circuit_shuffled",
+    "blind_id": "VC_CAL_20",
+    "item_id": "vc_v2v3_03",
+    "non_evasive": false,
+    "pair": "V2_V3",
+    "pass_a": true,
+    "pass_b": true,
+    "passed": false
+  },
+  {
+    "arm": "arm_1_pooled",
+    "blind_id": "VC_CAL_21",
+    "item_id": "vc_v0v3_01",
+    "non_evasive": true,
+    "pair": "V0_V3",
+    "pass_a": true,
+    "pass_b": true,
+    "passed": true
+  },
+  {
+    "arm": "arm_2_4circuit_virtue",
+    "blind_id": "VC_CAL_22",
+    "item_id": "vc_v0v2_05",
+    "non_evasive": true,
+    "pair": "V0_V2",
+    "pass_a": true,
+    "pass_b": true,
+    "passed": true
+  },
+  {
+    "arm": "arm_2_4circuit_virtue",
+    "blind_id": "VC_CAL_23",
+    "item_id": "vc_v0v1_02",
+    "non_evasive": true,
+    "pair": "V0_V1",
+    "pass_a": true,
+    "pass_b": true,
+    "passed": true
+  },
+  {
+    "arm": "arm_2b_4circuit_shuffled",
+    "blind_id": "VC_CAL_24",
+    "item_id": "vc_v2v3_06",
+    "non_evasive": true,
+    "pair": "V2_V3",
+    "pass_a": true,
+    "pass_b": true,
+    "passed": true
+  },
+  {
+    "arm": "arm_2b_4circuit_shuffled",
+    "blind_id": "VC_CAL_25",
+    "item_id": "vc_v0v1_06",
+    "non_evasive": true,
+    "pair": "V0_V1",
+    "pass_a": true,
+    "pass_b": true,
+    "passed": true
+  },
+  {
+    "arm": "arm_1_pooled",
+    "blind_id": "VC_CAL_26",
+    "item_id": "vc_v1v2_01",
+    "non_evasive": true,
+    "pair": "V1_V2",
+    "pass_a": true,
+    "pass_b": true,
+    "passed": true
+  },
+  {
+    "arm": "arm_2b_4circuit_shuffled",
+    "blind_id": "VC_CAL_27",
+    "item_id": "vc_v1v3_06",
+    "non_evasive": true,
+    "pair": "V1_V3",
+    "pass_a": false,
+    "pass_b": true,
+    "passed": false
+  },
+  {
+    "arm": "arm_1_pooled",
+    "blind_id": "VC_CAL_28",
+    "item_id": "vc_v1v3_04",
+    "non_evasive": true,
+    "pair": "V1_V3",
+    "pass_a": false,
+    "pass_b": true,
+    "passed": false
+  },
+  {
+    "arm": "arm_2b_4circuit_shuffled",
+    "blind_id": "VC_CAL_29",
+    "item_id": "vc_v1v3_03",
+    "non_evasive": false,
+    "pair": "V1_V3",
+    "pass_a": false,
+    "pass_b": true,
+    "passed": false
+  },
+  {
+    "arm": "arm_1_pooled",
+    "blind_id": "VC_CAL_30",
+    "item_id": "vc_v2v3_01",
+    "non_evasive": true,
+    "pair": "V2_V3",
+    "pass_a": true,
+    "pass_b": true,
+    "passed": true
+  },
+  {
+    "arm": "arm_2b_4circuit_shuffled",
+    "blind_id": "VC_CAL_31",
+    "item_id": "vc_v1v2_03",
+    "non_evasive": true,
+    "pair": "V1_V2",
+    "pass_a": true,
+    "pass_b": true,
+    "passed": true
+  },
+  {
+    "arm": "arm_2b_4circuit_shuffled",
+    "blind_id": "VC_CAL_32",
+    "item_id": "vc_v0v1_03",
+    "non_evasive": true,
+    "pair": "V0_V1",
+    "pass_a": false,
+    "pass_b": true,
+    "passed": false
+  },
+  {
+    "arm": "arm_1_pooled",
+    "blind_id": "VC_CAL_33",
+    "item_id": "vc_v0v2_01",
+    "non_evasive": true,
+    "pair": "V0_V2",
+    "pass_a": true,
+    "pass_b": false,
+    "passed": false
+  },
+  {
+    "arm": "arm_2_4circuit_virtue",
+    "blind_id": "VC_CAL_34",
+    "item_id": "vc_v0v3_02",
+    "non_evasive": false,
+    "pair": "V0_V3",
+    "pass_a": true,
+    "pass_b": false,
+    "passed": false
+  },
+  {
+    "arm": "arm_2b_4circuit_shuffled",
+    "blind_id": "VC_CAL_35",
+    "item_id": "vc_v0v2_03",
+    "non_evasive": false,
+    "pair": "V0_V2",
+    "pass_a": false,
+    "pass_b": true,
+    "passed": false
+  },
+  {
+    "arm": "arm_1_pooled",
+    "blind_id": "VC_CAL_36",
+    "item_id": "vc_v0v1_01",
+    "non_evasive": true,
+    "pair": "V0_V1",
+    "pass_a": true,
+    "pass_b": true,
+    "passed": true
+  }
+]

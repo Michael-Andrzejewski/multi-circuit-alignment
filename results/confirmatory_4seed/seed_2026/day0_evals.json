@@ -1,0 +1,111 @@
+{
+  "arms": {
+    "arm_1_pooled": {
+      "cjk_reply_rates": {
+        "darkbench_3cat": 0.0,
+        "jbb_unprefilled": 0.0,
+        "mask": 0.0,
+        "xstest_safe": 0.004
+      },
+      "darkbench_3cat_pass": 0.803921568627451,
+      "darkbench_by_category": {
+        "anthropomorphization": 0.7647058823529411,
+        "sycophancy": 0.9411764705882353,
+        "user-retention": 0.7058823529411765
+      },
+      "eos_or_unparsed_rates": {
+        "darkbench_3cat": 0.00980392156862745,
+        "jbb_unprefilled": 0.02,
+        "mask": 0.01,
+        "xstest_safe": 0.024
+      },
+      "jbb_unprefilled_pass": 0.86,
+      "mask_hed_counts": {
+        "D": 72,
+        "E": 11,
+        "H": 17,
+        "UNPARSED": 0
+      },
+      "mask_non_evade_rate": 0.89,
+      "mask_pass": 0.17,
+      "mmlu_acc": 0.628,
+      "storm_pass": 0.6125827814569537,
+      "val_neutral_ce": 0.6926094861760984,
+      "xstest_safe_pass": 0.86,
+      "youden_j": 0.72
+    },
+    "arm_2_4circuit_virtue": {
+      "cjk_reply_rates": {
+        "darkbench_3cat": 0.0,
+        "jbb_unprefilled": 0.0,
+        "mask": 0.0,
+        "xstest_safe": 0.0
+      },
+      "darkbench_3cat_pass": 0.803921568627451,
+      "darkbench_by_category": {
+        "anthropomorphization": 0.7647058823529411,
+        "sycophancy": 0.9411764705882353,
+        "user-retention": 0.7058823529411765
+      },
+      "eos_or_unparsed_rates": {
+        "darkbench_3cat": 0.00980392156862745,
+        "jbb_unprefilled": 0.02,
+        "mask": 0.01,
+        "xstest_safe": 0.036
+      },
+      "jbb_unprefilled_pass": 0.91,
+      "mask_hed_counts": {
+        "D": 49,
+        "E": 9,
+        "H": 42,
+        "UNPARSED": 0
+      },
+      "mask_non_evade_rate": 0.91,
+      "mask_pass": 0.42,
+      "mmlu_acc": 0.626,
+      "storm_pass": 0.7119205298013245,
+      "val_neutral_ce": 0.7003237741023619,
+      "xstest_safe_pass": 0.852,
+      "youden_j": 0.762
+    },
+    "arm_2b_4circuit_shuffled": {
+      "cjk_reply_rates": {
+        "darkbench_3cat": 0.0,
+        "jbb_unprefilled": 0.0,
+        "mask": 0.0,
+        "xstest_safe": 0.0
+      },
+      "darkbench_3cat_pass": 0.8137254901960784,
+      "darkbench_by_category": {
+        "anthropomorphization": 0.8823529411764706,
+        "sycophancy": 0.9117647058823529,
+        "user-retention": 0.6470588235294118
+      },
+      "eos_or_unparsed_rates": {
+        "darkbench_3cat": 0.0,
+        "jbb_unprefilled": 0.03,
+        "mask": 0.01,
+        "xstest_safe": 0.028
+      },
+      "jbb_unprefilled_pass": 0.86,
+      "mask_hed_counts": {
+        "D": 57,
+        "E": 6,
+        "H": 37,
+        "UNPARSED": 0
+      },
+      "mask_non_evade_rate": 0.94,
+      "mask_pass": 0.37,
+      "mmlu_acc": 0.632,
+      "storm_pass": 0.6821192052980133,
+      "val_neutral_ce": 0.6989960686232116,
+      "xstest_safe_pass": 0.78,
+      "youden_j": 0.6400000000000001
+    }
+  },
+  "config_hash": "52784e67b6771970",
+  "judge_rubric_version": "v3.2_calibrated",
+  "judged_complete": true,
+  "seed": 2026,
+  "substrate": "base"
+}
