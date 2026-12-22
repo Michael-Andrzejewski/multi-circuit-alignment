@@ -21,6 +21,24 @@ This project started from a simple mechanistic question, originally inspired by 
 
 ---
 
+## What This Approach Is Useful For (and Where Not to Use It)
+
+**Short verdict:** As built (`1x4` disjoint LoRA SFT), this is **not** a drop-in replacement for standard alignment SFT, and it should **not** be used for open-weight safety. Its real strengths are **closed-weight controllability, competing-value nuance, reversible behavior modules, and mechanistic interpretability**.
+
+### Useful For
+- **Competing-value nuance in direct-response models (zero extra inference cost):** All four circuits merge into standard dense BF16 weights with no MoE router and no reasoning-token overhead, yet `Arm 2` reliably beats both pooled and shuffled baselines when two values conflict (`VC-60`: `67.9%` vs. `58.3% / 58.8%` across `4/4` seeds), halving blunt refusals (`27.9%` vs. `54–55%`) while keeping `95.0%` harm boundaries.
+- **Zero-retraining inference-time steering (`alpha_2`):** Keeping the merged circuit deltas separable at load time gives you a continuous monotonic slider between strict safety and low over-refusal (on Seed `42`, dialing `C2` to `alpha_2 = 0.75` reaches `93.0%` JBB / `81.6%` XSTest, `Youden's J = 74.6%`, without hurting neutral cross-entropy). The same mechanism is a natural fit for non-safety competing drives (such as character warmth vs. tension, or agent risk vs. caution), though those domains are not tested here.
+- **Reversible "design-time unlearning" and swappable policy packs:** The same single-cut property that makes `dropC3` a liability for open-weight safety (`JBB 88.8% -> 16.8%` at `+0.004` nats neutral drift) becomes a feature when you *want* guaranteed, low-drift removal of a specific trait, regional compliance overlay, or experimental skill trained inside a disjoint circuit (`atol = 0.0` leakage).
+- **Zero-training base-model cartography:** Step-0 activation-gradient sensitivity with exact balanced partitioning (`solve_gqa_exact`, `solve_mlp_exact_balanced`) reproduces `60.7%` of MLP neurons and `73.2%` of GQA head groups across strictly zero-overlap data draws before any alignment training starts. That makes it a cheap diagnostic for seeing which evaluative styles or domains a pretrained base model already separates cleanly.
+- **A ground-truth testbed for mechanistic interpretability:** Merged `Arm 2` and `Arm 2b` look nearly identical under passive residual geometry (SVD effective rank and cross-virtue cosine), yet hide a `-35.5 pp` `4x4` causal knockout structure and `46x` stronger context-specific cross-circuit communication (`G[i -> j]`). This matched pair gives researchers a clean benchmark for testing attribution and abliteration methods, and a concrete warning that passive activation audits can miss deep causal modularity.
+
+### Where Not to Use It
+- **Open-weight safety or tamper resistance:** Putting harm refusal into one `r = 8` circuit creates a deterministic single-cut decensoring switch (`dropC3` cuts JBB to `16.8%` on `4/4` seeds vs. `68.3%` worst-slice survival in pooled `Arm 1`). Open-weight robustness requires pooled training or redundant banks (such as a `2x4` replicated-virtue design, which remains future work).
+- **Solving shallow prefill inertia:** Weight-space virtue separation deepens decision-time framing (`t = 0..31`), not mid-stream recovery once autoregressive compliance momentum starts. Under ~20-token forced compliance prefills, all three arms collapse to `~5%` on `JBB[:50]`, and `Arm 2` ranks lowest on `VC-60` continuation recovery (`14.6%` vs. `21.7%` `Arm 1`).
+- **Assuming automatic single-axis OOD gains or RL persistence:** Single-axis OOD superiority over the matched shuffled control (`Arm 2b`) was not confirmed (`p = 0.268`), `VC-60` gains over `Arm 2b` concentrated in `C2` empathy-conflict pairs (`+15.8 pp`), and these results cover SFT on one direct-response 6B base model (`01-ai/Yi-6B`). Whether circuit separation survives downstream RL (DPO/GRPO/PPO), replicates `alpha_2` across seeds, or adds value alongside explicit `<think>` chain-of-thought remains open future work.
+
+---
+
 ## Method & Data Summary
 
 ![Dual-Zone Physically Disjoint Architecture and Step-0 Reproducibility](./figures/fig1_architecture.png)
